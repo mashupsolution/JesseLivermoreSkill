@@ -1,0 +1,21 @@
+{
+  "name": "jesse-livermore",
+  "description": "Jesse Livermore's speculation and timing system: pivotal points, the Market Key, probe-and-pyramid sizing, fail-closed data integrity.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Thien Pham Van",
+    "url": "https://github.com/mashupsolution"
+  },
+  "homepage": "https://github.com/mashupsolution/JesseLivermoreSkill",
+  "repository": "https://github.com/mashupsolution/JesseLivermoreSkill",
+  "license": "MIT",
+  "keywords": [
+    "trading",
+    "speculation",
+    "technical-analysis",
+    "livermore",
+    "risk-management",
+    "pivotal-points",
+    "trend-following"
+  ]
+}

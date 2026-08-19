@@ -1,0 +1,22 @@
+{
+  "name": "jesse-livermore",
+  "owner": {
+    "name": "Thien Pham Van",
+    "url": "https://github.com/mashupsolution"
+  },
+  "plugins": [
+    {
+      "name": "jesse-livermore",
+      "displayName": "Jesse Livermore",
+      "source": "./",
+      "description": "Trade timing, pivotal points, stop placement and trading discipline, with a fail-closed data contract.",
+      "category": "trading",
+      "keywords": [
+        "trading",
+        "speculation",
+        "technical-analysis",
+        "risk-management"
+      ]
+    }
+  ]
+}
